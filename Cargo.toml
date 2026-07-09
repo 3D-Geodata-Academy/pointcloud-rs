@@ -1,0 +1,31 @@
+[package]
+name = "pointcloud-rs"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "Fast, lightweight point cloud IO and processing for Rust: LAS, PLY, XYZ, bounds, voxel down-sampling, normals."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/florentpoux/pointcloud-rs"
+keywords = ["point-cloud", "las", "ply", "lidar", "3d"]
+categories = ["science::geo", "graphics", "parser-implementations"]
+readme = "README.md"
+include = [
+    "src/**",
+    "Cargo.toml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
+]
+
+[features]
+default = ["parallel"]
+## Parse and process points on all cores with rayon.
+parallel = ["dep:rayon"]
+
+[dependencies]
+memmap2 = "0.9"
+rayon = { version = "1.10", optional = true }
+
+[dev-dependencies]
+tempfile = "3"
