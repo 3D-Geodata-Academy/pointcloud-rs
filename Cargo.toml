@@ -5,7 +5,10 @@ edition = "2021"
 rust-version = "1.80"
 description = "Fast, lightweight point cloud IO and processing for Rust: LAS, PLY, XYZ, bounds, voxel down-sampling, normals."
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/florentpoux/pointcloud-rs"
+repository = "https://github.com/neurones3d/pointcloud-rs"
+homepage = "https://neurones3d.com/open-source/"
+documentation = "https://docs.rs/pointcloud-rs"
+authors = ["Florent Poux <howto@learngeodata.eu>"]
 keywords = ["point-cloud", "las", "ply", "lidar", "3d"]
 categories = ["science::geo", "graphics", "parser-implementations"]
 readme = "README.md"
@@ -16,6 +19,7 @@ include = [
     "CHANGELOG.md",
     "LICENSE-MIT",
     "LICENSE-APACHE",
+    "CITATION.cff",
 ]
 
 [features]

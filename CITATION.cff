@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use pointcloud-rs in research, please cite it as below."
+title: "pointcloud-rs: fast, lightweight point cloud IO and processing for Rust"
+type: software
+authors:
+  - family-names: Poux
+    given-names: Florent
+    orcid: "https://orcid.org/0000-0001-6368-4399"
+    affiliation: "3D Geodata Academy"
+repository-code: "https://github.com/neurones3d/pointcloud-rs"
+url: "https://neurones3d.com/open-source/"
+license: "MIT OR Apache-2.0"
+version: "0.1.0"
+date-released: "2026-09-25"
+keywords:
+  - point cloud
+  - LiDAR
+  - LAS
+  - PLY
+  - Rust

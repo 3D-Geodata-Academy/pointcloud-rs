@@ -1,5 +1,5 @@
 //! Point cloud file IO: LAS, PLY and XYZ, plus extension-dispatching
-//! [`read`] and [`write`] helpers.
+//! [`read()`] and [`write()`] helpers.
 
 mod las;
 mod ply;

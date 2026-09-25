@@ -1,13 +1,35 @@
 # pointcloud-rs
 
+[![crates.io](https://img.shields.io/crates/v/pointcloud-rs.svg)](https://crates.io/crates/pointcloud-rs)
+[![docs.rs](https://docs.rs/pointcloud-rs/badge.svg)](https://docs.rs/pointcloud-rs)
+[![CI](https://github.com/neurones3d/pointcloud-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/neurones3d/pointcloud-rs/actions/workflows/ci.yml)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
+
 **The 3D point cloud library for Rust.**
 
-Fast, lightweight point cloud IO and processing: LAS, PLY, XYZ, bounds, voxel down-sampling, normal estimation. `pointcloud-rs` is the open source foundation of the [Neurones 3D Engine](https://github.com/florentpoux): the small, dependency-light core that the engine builds on, extracted so any Rust project can use it.
+Fast, lightweight point cloud IO and processing: LAS, PLY, XYZ, bounds, voxel down-sampling, normal
+estimation. `pointcloud-rs` is the open-source core of **[Neurones 3D](https://neurones3d.com/)**, the
+offline point cloud and Gaussian splatting software: the small, dependency-light part of its engine,
+extracted so any Rust project can use it.
 
 - **100% Rust**, no C bindings, no build scripts.
 - **Two dependencies total**: `memmap2`, and `rayon` behind the default-on `parallel` feature. Disable it and the crate is serial with a single dependency.
 - **Robust by construction**: corrupt, truncated or hostile files return `Err`, never a panic. Every header field that controls a slice is validated against the real file length first.
 - **Fast**: LAS and binary PLY are memory-mapped and parsed in parallel across all cores.
+
+## Measured
+
+`cargo run --release --example info -- PCID5_Area_4.las` on the S3DIS Area 4 laser scan
+(**43,470,014 points**, LAS with color, intensity and classification, 1.48 GB), AMD Ryzen 9 5900X
+(12 cores), 32 GB, NVMe SSD, Rust 1.96:
+
+| Step | Time |
+|---|---|
+| Read the whole file (first run, file not cached) | **1.21 s** |
+| Read the whole file (file in the OS cache) | **0.57 s** |
+| Voxel down-sample at 5 cm, to 1,890,639 points | **2.4 s** |
+
+About **76 million points a second** from a cached file. Run the same example on your own data.
 
 ## Quick start
 
@@ -67,6 +89,17 @@ fn main() -> pointcloud_rs::Result<()> {
 - E57 reading
 - KD-tree neighbor queries for k-nearest-neighbor normals
 - Plane and primitive fitting
+
+## Citing
+
+If you use pointcloud-rs in research, cite it with [CITATION.cff](CITATION.cff) (GitHub's
+*Cite this repository* button gives BibTeX and APA).
+
+## Neurones 3D
+
+For the whole job without code: AI classification, segmentation, dimensioned floor plans with
+sections and elevations (DXF, PDF, SVG), DTM and contours, change detection and Gaussian splats,
+see **[Neurones 3D](https://neurones3d.com/)**, free to run for Windows, by the same author.
 
 ## License
 
