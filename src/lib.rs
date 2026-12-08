@@ -1,6 +1,7 @@
 //! Fast, lightweight point cloud IO and processing for Rust.
 //!
-//! `pointcloud-rs` is the open source foundation of the Neurones 3D engine:
+//! `pointcloud-rs` is the open source foundation of the [Neurones 3D](https://neurones3d.com/) engine,
+//! by Florent Poux and the [3D Geodata Academy](https://learngeodata.eu):
 //! a small, dependency-light crate for reading, writing and processing 3D
 //! point clouds.
 //!

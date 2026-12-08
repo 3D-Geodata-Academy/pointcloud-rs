@@ -1,20 +1,26 @@
 cff-version: 1.2.0
 message: "If you use pointcloud-rs in research, please cite it as below."
 title: "pointcloud-rs: fast, lightweight point cloud IO and processing for Rust"
+abstract: "pointcloud-rs is a 100% Rust library for point cloud input, output and processing: memory-mapped, parallel LAS and PLY reading, XYZ text, bounds, voxel down-sampling, random and every-nth subsampling, and PCA normal estimation. It is the open-source core extracted from the engine of Neurones 3D, the offline point cloud and Gaussian splatting software by the 3D Geodata Academy."
 type: software
 authors:
   - family-names: Poux
     given-names: Florent
     orcid: "https://orcid.org/0000-0001-6368-4399"
-    affiliation: "3D Geodata Academy"
-repository-code: "https://github.com/neurones3d/pointcloud-rs"
-url: "https://neurones3d.com/open-source/"
+    affiliation: "3D Geodata Academy, Paris, France"
+    website: "https://learngeodata.eu"
+repository-code: "https://github.com/3D-Geodata-Academy/pointcloud-rs"
+url: "https://neurones3d.com/"
 license: "MIT OR Apache-2.0"
 version: "0.1.0"
-date-released: "2026-09-25"
+date-released: "2026-12-08"
 keywords:
   - point cloud
   - LiDAR
+  - 3D spatial AI
   - LAS
   - PLY
+  - voxel down-sampling
+  - normal estimation
   - Rust
+  - Neurones 3D

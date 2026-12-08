@@ -2,7 +2,7 @@
 
 [![crates.io](https://img.shields.io/crates/v/pointcloud-rs.svg)](https://crates.io/crates/pointcloud-rs)
 [![docs.rs](https://docs.rs/pointcloud-rs/badge.svg)](https://docs.rs/pointcloud-rs)
-[![CI](https://github.com/neurones3d/pointcloud-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/neurones3d/pointcloud-rs/actions/workflows/ci.yml)
+[![CI](https://github.com/3D-Geodata-Academy/pointcloud-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/3D-Geodata-Academy/pointcloud-rs/actions/workflows/ci.yml)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 
 **The 3D point cloud library for Rust.**
@@ -97,9 +97,30 @@ If you use pointcloud-rs in research, cite it with [CITATION.cff](CITATION.cff) 
 
 ## Neurones 3D
 
-For the whole job without code: AI classification, segmentation, dimensioned floor plans with
-sections and elevations (DXF, PDF, SVG), DTM and contours, change detection and Gaussian splats,
-see **[Neurones 3D](https://neurones3d.com/)**, free to run for Windows, by the same author.
+`pointcloud-rs` is extracted from the engine of **[Neurones 3D](https://neurones3d.com/)**, by the
+same author. For the whole job from a scan to a deliverable, Neurones 3D comes in 3 parts:
+
+- **The free viewer**: open any point cloud, look around and measure.
+- **The Neurones 3D Desktop Engine**, for Windows: AI classification, segmentation, dimensioned
+  floor plans with sections and elevations (DXF, PDF, SVG), DTM and contours, change detection and
+  Gaussian splats, without writing code.
+- **Neurones 3D Science**: the Python research platform, for teams who build their own pipelines.
+
+## Author
+
+`pointcloud-rs` is written and maintained by **Florent Poux**, PhD, founder of the
+**[3D Geodata Academy](https://learngeodata.eu)** in Paris and author of
+*3D Data Science with Python* (O'Reilly). He works on point cloud processing and 3D spatial AI,
+in research and in industry, and teaches it to engineers, surveyors and researchers.
+
+- ORCID: [0000-0001-6368-4399](https://orcid.org/0000-0001-6368-4399)
+- Google Scholar: [Florent Poux](https://scholar.google.com/citations?user=eoyJ6eYAAAAJ)
+- Courses and articles: [learngeodata.eu](https://learngeodata.eu), [Medium](https://medium.com/@florentpoux)
+- Videos: [YouTube @FlorentPoux](https://www.youtube.com/@FlorentPoux)
+- LinkedIn: [Florent Poux](https://www.linkedin.com/in/florent-poux-point-cloud),
+  [3D Geodata Academy](https://www.linkedin.com/company/3d-geodata-academy)
+
+Published by the [3D Geodata Academy](https://github.com/3D-Geodata-Academy) organization.
 
 ## License
 
